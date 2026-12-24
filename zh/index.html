@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>净空 DiskClear — 看得见的空间，删得安心的垃圾</title>
+  <meta name="description" content="净空 DiskClear：买断不订阅的 Windows 磁盘空间可视化与安全清理工具。先看清空间去向，清理先进入 30 天可还原的清理回收站；无广告、无捆绑、无遥测。">
+  <link rel="icon" href="../assets/icon.png">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <link rel="alternate" hreflang="en" href="../index.html">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html"><img src="../assets/icon.png" alt="" width="34" height="34">净空 DiskClear</a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#how">工作原理</a>
+        <a href="#safety">安全性</a>
+        <a href="#pricing">定价</a>
+        <a href="#faq">常见问题</a>
+        <a href="support.html">支持</a>
+        <a class="lang" href="../index.html" hreflang="en" lang="en">English</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap hero">
+      <div>
+        <span class="badge">预发布 · v0.1 准备中</span>
+        <h1>先看清空间去了哪，<br>再安心地清理。</h1>
+        <p class="lead">净空 DiskClear 是一款 Windows 磁盘空间可视化与安全清理工具：看见空间被什么占用，选择要清理的内容，并在 30 天内可以还原。无订阅、无捆绑、无广告、无遥测，也不需要管理员权限。</p>
+        <div class="buttons">
+          <a class="btn btn-primary" href="#how">看看怎么用</a>
+          <a class="btn btn-ghost" href="#pricing">定价与上市</a>
+        </div>
+        <p class="notice">DiskClear 尚未公开发布。Microsoft Store 页面与下载链接会在上线后出现在这里；目前不接受购买、预购或付款。</p>
+      </div>
+      <figure class="shot">
+        <img src="../assets/screenshots/zh-overview.png" width="1440" height="900" alt="净空 DiskClear 中文总览界面：磁盘空间、清理分类与清理回收站摘要。">
+      </figure>
+    </div>
+
+    <section id="how">
+      <div class="wrap">
+        <p class="kicker">先看清</p>
+        <h2>先看见，再决定清理什么。</h2>
+        <p class="muted">树图、占用最多的目录和大文件列表，让你在移动任何文件之前就知道空间去了哪。6 条默认规则覆盖系统临时文件、浏览器缓存、Windows 更新下载、崩溃转储、缩略图缓存，以及开发缓存（npm、pip、cargo）。</p>
+        <div class="screenshot-grid">
+          <figure class="shot">
+            <img src="../assets/screenshots/zh-analyze.png" width="1440" height="900" loading="lazy" alt="净空 DiskClear 空间分析界面：树图与占用最多的目录。">
+          </figure>
+          <figure class="shot">
+            <img src="../assets/screenshots/zh-quarantine.png" width="1440" height="900" loading="lazy" alt="净空 DiskClear 清理回收站：暂存批次与还原按钮。">
+          </figure>
+        </div>
+        <div class="cards">
+          <div class="card"><h3>树图、大目录、大文件</h3><p>直接找到真正占空间的目录或文件，而不是只看分类总量猜。</p></div>
+          <div class="card"><h3>6 条默认规则</h3><p>系统临时文件、浏览器缓存、Windows 更新缓存、崩溃转储、缩略图缓存和 npm/pip/cargo 缓存，全部写在可读的 JSON 里。</p></div>
+          <div class="card"><h3>清理回收站与 30 天还原</h3><p>清理会先把文件移入本地的清理回收站；默认 30 天内可还原，是否清空由你决定。</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="safety">
+      <div class="wrap grid-2">
+        <div>
+          <p class="kicker">安全设计</p>
+          <h2>点错了，也应该能还原。</h2>
+          <p class="muted">净空 DiskClear 的原则是：除非你明确选择永久删除，否则清理都应当可以撤回。它是本地 Windows 应用：不需要账号、不连云、没有后台服务。</p>
+          <ul class="checks">
+            <li><strong>先进入清理回收站。</strong>清理会把文件移入本地清理回收站，默认 30 天内可还原；只有清空回收站或条目过期之后，空间才会真正释放。</li>
+            <li><strong>硬保护路径。</strong>Windows、System32、WinSxS、Program Files 等系统位置无论规则或手动选择如何，都不会被清理。</li>
+            <li><strong>不需要管理员权限。</strong>以普通用户运行，不请求 UAC 提权。</li>
+            <li><strong>不联网、无遥测。</strong>应用不连接互联网，不收集使用数据，不含广告或第三方捆绑。</li>
+            <li><strong>开放规则。</strong>清理规则是明文 JSON，不是黑盒启发式。核心引擎、CLI、规则与测试计划以 MIT 许可公开。</li>
+          </ul>
+        </div>
+        <figure class="shot">
+          <img src="../assets/screenshots/zh-settings.png" width="1440" height="900" loading="lazy" alt="净空 DiskClear 设置界面：语言、主题、自动清理保留天数与安全选项。">
+        </figure>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <div class="wrap">
+        <p class="kicker">定价与上市</p>
+        <h2>首发免费；Pro 以后买断，不按月。</h2>
+        <div class="pricing">
+          <div class="price-card featured">
+            <h3>DiskClear <span class="tag">v0.1 · 免费</span></h3>
+            <p class="price">免费</p>
+            <p class="muted">扫描、6 条默认规则、安全清理、清理回收站与 30 天还原、本地启发式建议、CLI，以及 English / 简体中文。</p>
+          </div>
+          <div class="price-card">
+            <h3>DiskClear Pro <span class="tag">计划中</span></h3>
+            <p class="price">一次性买断</p>
+            <p class="muted">计划在 v0.2 提供：定时清理、持续维护的深度应用规则包、重复文件与大文件工作流、优先支持。无订阅、无自动续费。价格与上线时间将在 Pro 可用时公布；目前没有预购或早鸟销售。</p>
+          </div>
+        </div>
+        <p class="notice">v0.1 免费，Pro 功能不属于 v0.1。目前不接受 Pro 预购、定金或付款。Pro 候补登记计划随 v0.1 开放，目前尚未上线。</p>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="wrap">
+        <p class="kicker">常见问题</p>
+        <h2>大家最先问的问题</h2>
+        <details><summary>现在可以下载 DiskClear 吗？</summary><p>还不能。DiskClear 仍在预发布准备中，目前没有公开下载链接或 Microsoft Store 页面，也不接受付款。上线后本页与 Store 页面会更新。</p></details>
+        <details><summary>真的免费吗？以后会变成订阅吗？</summary><p>v0.1 免费。Pro 计划为一次性买断，不订阅、不自动续费，并且要等 Pro 功能交付后才开卖。v0.1 期间没有预购，也不预售。</p></details>
+        <details><summary>为什么清理后空间没有立刻变大？</summary><p>因为清理只是把文件移入清理回收站，并没有永久删除；在清空回收站或条目过期之前，这些字节仍然占用磁盘。界面会把可还原的移动标为“暂存大小”，不会说成已经释放空间。</p></details>
+        <details><summary>清理可以撤销吗？</summary><p>可以。默认情况下，被清理的文件在清理回收站中保留 30 天并可还原。清空回收站或清理过期批次是永久操作，无法撤销。</p></details>
+        <details><summary>需要管理员权限吗？</summary><p>不需要。以普通用户身份运行，不请求提权。部分系统位置受保护，不会被清理；受保护文件会给出失败说明，而不是强制删除。</p></details>
+        <details><summary>会联网或收集数据吗？</summary><p>不会。应用按离线设计，不发送遥测。设置与清理回收站都保存在本机。详情见 <a href="privacy.html">隐私政策</a>（包括 GitHub Pages 托管本网站时的技术日志说明）。</p></details>
+        <details><summary>支持哪些 Windows 版本？</summary><p>目标：Windows 10 22H2 及以上、Windows 11，x64。v0.1 不计划支持 ARM64 与 Windows 7/8。Windows 实机验证仍在进行中。</p></details>
+        <details><summary>应用开源吗？</summary><p>清理规则是明文 JSON；核心引擎、CLI、规则与测试计划以 MIT 许可公开，桌面应用与 Store 构建可能保持专有。目前尚未链接公开源码仓库，开放后会更新本页。</p></details>
+        <details><summary>退款怎么处理？</summary><p>v0.1 没有购买，因此没有退款事项。未来官网直购 Pro 计划提供 14 天无理由退款；通过 Microsoft Store 购买按 Microsoft Store 政策处理。</p></details>
+        <details><summary>怎么判断能不能放心试用？</summary><p>DiskClear 会先把文件移入清理回收站，阻止清理受保护的系统路径，不需要管理员权限，也不联网。它仍是新产品，建议先在可承担风险的文件上试用并保留备份，重要数据使用前请阅读 <a href="privacy.html">隐私政策</a>。</p></details>
+        <div class="buttons"><a class="btn btn-primary" href="support.html">获取支持</a><a class="btn btn-ghost" href="privacy.html">隐私政策</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-row">
+        <div>净空 DiskClear 是 Shawn Cheng 的独立项目，与 Microsoft 或其他厂商无关联。<br><span class="small">本页为预发布页面，功能与可用性在正式发布前可能调整。</span></div>
+        <div class="footer-links">
+          <a href="privacy.html">隐私</a>
+          <a href="support.html">支持</a>
+          <a href="https://github.com/yfccb/diskclear/issues" rel="noopener">GitHub</a>
+          <a href="../index.html" lang="en">English</a>
+        </div>
+      </div>
+      <p class="small">© 2026 DiskClear. Microsoft Store 是 Microsoft Corporation 的商标。</p>
+    </div>
+  </footer>
+</body>
+</html>

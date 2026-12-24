@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DiskClear — See what's eating your disk. Clean with 30-day undo.</title>
+  <meta name="description" content="DiskClear is a reversible, subscription-free Windows disk cleaner: visualize disk usage, clean safely into a 30-day Cleanup Bin, and restore mistakes. No ads, no bundles, no telemetry.">
+  <link rel="icon" href="assets/icon.png">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="alternate" hreflang="zh-CN" href="zh/index.html">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html"><img src="assets/icon.png" alt="" width="34" height="34">DiskClear</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#how">How it works</a>
+        <a href="#safety">Safety</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="support.html">Support</a>
+        <a class="lang" href="zh/index.html" hreflang="zh-CN" lang="zh-CN">中文</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap hero">
+      <div>
+        <span class="badge">Pre-release · v0.1 in preparation</span>
+        <h1>See what's eating your disk.<br>Clean with confidence.</h1>
+        <p class="lead">DiskClear is a Windows disk-space visualizer and safe cleaner. See what is using your disk, choose what to clean, and undo it for 30 days. No subscription, no bundles, no ads, no telemetry — and no admin rights required.</p>
+        <div class="buttons">
+          <a class="btn btn-primary" href="#how">See how it works</a>
+          <a class="btn btn-ghost" href="#pricing">Pricing &amp; availability</a>
+        </div>
+        <p class="notice">DiskClear is not yet publicly available. The Microsoft Store listing and download links will appear here when they are live. No purchases or pre-orders are being accepted.</p>
+      </div>
+      <figure class="shot">
+        <img src="assets/screenshots/en-overview.png" width="1440" height="900" alt="DiskClear English overview screen showing disk space, cleanup categories and a Cleanup Bin summary.">
+      </figure>
+    </div>
+
+    <section id="how">
+      <div class="wrap">
+        <p class="kicker">See it first</p>
+        <h2>Visualize first. Then clean what you choose.</h2>
+        <p class="muted">A treemap, top folders and a big-files list show where the space went before anything is moved. The six default rules cover system temporary files, browser caches, Windows Update downloads, crash dumps, thumbnail caches and developer caches (npm, pip and cargo).</p>
+        <div class="screenshot-grid">
+          <figure class="shot">
+            <img src="assets/screenshots/en-analyze.png" width="1440" height="900" loading="lazy" alt="DiskClear Analyze screen with a treemap of disk usage and top folders.">
+          </figure>
+          <figure class="shot">
+            <img src="assets/screenshots/en-quarantine.png" width="1440" height="900" loading="lazy" alt="DiskClear Cleanup Bin with staged cleanup batches and restore controls.">
+          </figure>
+        </div>
+        <div class="cards">
+          <div class="card"><h3>Treemap, top folders, big files</h3><p>Find the folder or file that is actually taking space, instead of guessing from a category total.</p></div>
+          <div class="card"><h3>Six default rules</h3><p>Temporary files, browser caches, Windows Update cache, crash dumps, thumbnail cache and npm/pip/cargo caches, defined in readable JSON.</p></div>
+          <div class="card"><h3>Cleanup Bin with 30-day undo</h3><p>Cleanup moves files into a local Cleanup Bin first. Restore them within 30 days by default; empty the bin only when you choose to.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="safety">
+      <div class="wrap grid-2">
+        <div>
+          <p class="kicker">Safety by design</p>
+          <h2>A wrong click should be recoverable.</h2>
+          <p class="muted">DiskClear is built around one rule: cleaning should be reversible unless you explicitly decide otherwise. It is a local Windows app — no account, no cloud, no background service.</p>
+          <ul class="checks">
+            <li><strong>Cleanup Bin first.</strong> Cleanup moves files into a local Cleanup Bin; they are restorable for 30 days by default. Space is only freed after you empty the bin or entries expire.</li>
+            <li><strong>Hard-protected paths.</strong> Windows, System32, WinSxS, Program Files and other system locations are blocked from cleanup, regardless of rules or manual selection.</li>
+            <li><strong>No admin rights.</strong> DiskClear runs as your normal user and does not request UAC elevation.</li>
+            <li><strong>No network. No telemetry.</strong> The app does not connect to the internet, does not collect usage data and does not include ads or third-party bundles.</li>
+            <li><strong>Open rules.</strong> Cleanup rules are plain JSON, not hidden heuristics. The core engine, CLI, rules and tests are planned to be published under the MIT license.</li>
+          </ul>
+        </div>
+        <figure class="shot">
+          <img src="assets/screenshots/en-settings.png" width="1440" height="900" loading="lazy" alt="DiskClear Settings screen with language, theme, cleanup retention and safety options.">
+        </figure>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <div class="wrap">
+        <p class="kicker">Pricing &amp; availability</p>
+        <h2>Free at launch. Pro later — once, not monthly.</h2>
+        <div class="pricing">
+          <div class="price-card featured">
+            <h3>DiskClear <span class="tag">v0.1 · Free</span></h3>
+            <p class="price">Free</p>
+            <p class="muted">Scanning, the six default rules, safe cleanup, the Cleanup Bin and 30-day restore, local suggestions, CLI and both English and Simplified Chinese.</p>
+          </div>
+          <div class="price-card">
+            <h3>DiskClear Pro <span class="tag">Planned</span></h3>
+            <p class="price">One-time purchase</p>
+            <p class="muted">Planned for v0.2: scheduled cleaning, maintained deep app rule packs, duplicate-file and large-file workflows, and priority support. No subscription and no auto-renewal. Pricing and release date will be announced when Pro is available; there is no pre-order or early-bird sale now.</p>
+          </div>
+        </div>
+        <p class="notice">DiskClear v0.1 will be free, and Pro features are not part of v0.1. We do not accept pre-orders, deposits or payments for Pro yet. A Pro waitlist is planned to open with v0.1; it is not live yet.</p>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="wrap">
+        <p class="kicker">FAQ</p>
+        <h2>Questions people ask first</h2>
+        <details><summary>Is DiskClear available now?</summary><p>Not yet. DiskClear is in pre-release preparation. There is no public download link or Microsoft Store listing yet, and no payments are being accepted. This page and the Store listing will be updated at launch.</p></details>
+        <details><summary>Is it really free? Is there a subscription?</summary><p>v0.1 will be free. Pro is planned as a one-time purchase — no subscription and no auto-renewal — and will only go on sale after its features are delivered. There are no pre-orders or pre-sales during v0.1.</p></details>
+        <details><summary>Why did my free space not increase immediately after cleaning?</summary><p>Because cleaning moves files into the Cleanup Bin instead of permanently deleting them. The bytes are still on your disk until you empty the Cleanup Bin or the entries expire. DiskClear labels this as "staged size" so a reversible move is never described as freed space.</p></details>
+        <details><summary>Can I undo a cleanup?</summary><p>Yes — by default, cleaned files stay in the Cleanup Bin for 30 days and can be restored. Emptying the Cleanup Bin or purging an expired batch is permanent and cannot be undone.</p></details>
+        <details><summary>Does it need administrator rights?</summary><p>No. DiskClear is designed to run as your normal user account and does not request elevation. Some system locations are protected and will not be cleaned; protected files fail with an explanation instead of being forced.</p></details>
+        <details><summary>Does DiskClear connect to the internet or collect data?</summary><p>No. The app is offline by design and does not send telemetry. Settings and the Cleanup Bin stay on your device. See the <a href="privacy.html">Privacy Policy</a> for details (including how GitHub Pages hosting handles this website).</p></details>
+        <details><summary>Which Windows versions are supported?</summary><p>Target: Windows 10 22H2 and later, and Windows 11, x64. ARM64 and Windows 7/8 are not planned for v0.1. Windows real-machine validation is still in progress.</p></details>
+        <details><summary>Is the app open source?</summary><p>The cleanup rules are plain JSON and the core engine, CLI, rules and tests are planned to be published under the MIT license. The desktop app and Store build may remain proprietary. No public source repository is linked here yet; when it is, this page will be updated.</p></details>
+        <details><summary>How do refunds work?</summary><p>v0.1 has no purchases, so there is nothing to refund. For future direct Pro purchases, the planned policy is a 14-day no-questions refund. Purchases made through the Microsoft Store follow Microsoft Store policies.</p></details>
+        <details><summary>How do I know it is safe to try?</summary><p>DiskClear moves files into the Cleanup Bin and blocks protected system paths; it does not request admin rights and never connects to the network. It is still a new product, so start with files you can afford to test on, keep backups, and read the <a href="privacy.html">Privacy Policy</a> before using it on important data.</p></details>
+        <div class="buttons"><a class="btn btn-primary" href="support.html">Get support</a><a class="btn btn-ghost" href="privacy.html">Privacy Policy</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-row">
+        <div>DiskClear is an independent project by Shawn Cheng. Not affiliated with Microsoft or any other vendor.<br><span class="small">This is a pre-release page. Features and availability may change before launch.</span></div>
+        <div class="footer-links">
+          <a href="privacy.html">Privacy</a>
+          <a href="support.html">Support</a>
+          <a href="https://github.com/yfccb/diskclear/issues" rel="noopener">GitHub</a>
+          <a href="zh/index.html" lang="zh-CN">中文</a>
+        </div>
+      </div>
+      <p class="small">© 2026 DiskClear. Microsoft Store is a trademark of Microsoft Corporation.</p>
+    </div>
+  </footer>
+</body>
+</html>
