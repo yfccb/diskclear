@@ -28,7 +28,14 @@ The included .nojekyll file makes GitHub Pages serve the files as plain static c
 - No waitlist form exists yet. When one is added, update the Privacy Policy before collecting emails.
 - Do not add analytics, trackers, external fonts or ad pixels if the "no cookies/no analytics" claim in the Privacy Policy is to remain true.
 - The Store URLs above can be entered in Partner Center now: Privacy policy URL, Website, Support contact info. If a custom domain is added later, add a CNAME and update the Store URLs.
-- Pre-release status is stated on the home page. Add Microsoft Store / download links only when v0.1 is actually released.
+- Pre-release status is stated on the home page. The **unsigned developer build** is available from GitHub Releases (tag v0.1.0-dev); the Microsoft Store link is added only when the signed Store release is live. Do not describe the GitHub developer build as signed or as the Store release.
+
+## Download / release
+
+- Developer build (unsigned): https://github.com/yfccb/diskclear/releases/tag/v0.1.0-dev
+- Assets: DiskClear-0.1.0-x64.exe, DiskClear-0.1.0-portable.exe, SHA256SUMS-dev.txt
+- Policy: Microsoft Store version will be signed by Microsoft (free re-sign); GitHub/website direct builds are labeled **unsigned developer builds** until an OV certificate is funded. Keep SmartScreen/Unknown publisher warnings and SHA-256 checksums visible.
+- The home page Download section links to the developer build and shows a warning; update it with the Store button when the Store listing is live.
 
 ## Pages
 

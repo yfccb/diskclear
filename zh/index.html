@@ -18,6 +18,7 @@
         <a href="#safety">安全性</a>
         <a href="#pricing">定价</a>
         <a href="#faq">常见问题</a>
+        <a href="#download">下载</a>
         <a href="support.html">支持</a>
         <a class="lang" href="../index.html" hreflang="en" lang="en">English</a>
       </nav>
@@ -32,9 +33,10 @@
         <p class="lead">净空 DiskClear 是一款 Windows 磁盘空间可视化与安全清理工具：看见空间被什么占用，选择要清理的内容，并在 30 天内可以还原。无订阅、无捆绑、无广告、无遥测，也不需要管理员权限。</p>
         <div class="buttons">
           <a class="btn btn-primary" href="#how">看看怎么用</a>
+          <a class="btn btn-ghost" href="#download">下载开发者构建</a>
           <a class="btn btn-ghost" href="#pricing">定价与上市</a>
         </div>
-        <p class="notice">DiskClear 尚未公开发布。Microsoft Store 页面与下载链接会在上线后出现在这里；目前不接受购买、预购或付款。</p>
+        <p class="notice">DiskClear 尚未进入 Microsoft Store。GitHub Releases 已提供预发布、<strong>未签名的开发者构建</strong>；Store 版本上线时将由 Microsoft 签名。目前不接受购买、预购或付款。</p>
       </div>
       <figure class="shot">
         <img src="../assets/screenshots/zh-overview.png" width="1440" height="900" alt="净空 DiskClear 中文总览界面：磁盘空间、清理分类与清理回收站摘要。">
@@ -82,6 +84,27 @@
       </div>
     </section>
 
+    <section id="download">
+      <div class="wrap">
+        <p class="kicker">下载</p>
+        <h2>先试用未签名开发者构建，或等待 Store 签名版。</h2>
+        <p class="muted">v0.1 预发布开发者构建已在 GitHub Releases 提供，适用于 Windows 10 22H2+ / Windows 11 x64。它<strong>不是</strong> Microsoft Store 版本，也<strong>没有代码签名</strong>。Microsoft Store 版本将由 Microsoft 签名，是推荐给大多数用户的下载；上线后会在此添加链接。</p>
+        <div class="buttons">
+          <a class="btn btn-primary" href="https://github.com/yfccb/diskclear/releases/tag/v0.1.0-dev" rel="noopener">下载开发者构建（GitHub）</a>
+          <span class="btn btn-ghost" aria-disabled="true">Microsoft Store — 即将上线</span>
+        </div>
+        <div class="warning"><strong>未签名开发者构建。</strong>Windows 可能提示 SmartScreen 或“未知发布者”，安全软件也可能报警。运行前请校验 SHA-256。此构建面向技术用户与测试者；请保留备份，不要用于无法承受丢失的数据。Microsoft Store 版本将是签名、受支持的版本。</div>
+        <ul class="download-list">
+          <li><a href="https://github.com/yfccb/diskclear/releases/download/v0.1.0-dev/DiskClear-0.1.0-x64.exe" rel="noopener">DiskClear-0.1.0-x64.exe</a> — NSIS 安装程序（121,675,774 字节）</li>
+          <li><a href="https://github.com/yfccb/diskclear/releases/download/v0.1.0-dev/DiskClear-0.1.0-portable.exe" rel="noopener">DiskClear-0.1.0-portable.exe</a> — 便携版（110,641,183 字节）</li>
+          <li><a href="https://github.com/yfccb/diskclear/releases/download/v0.1.0-dev/SHA256SUMS-dev.txt" rel="noopener">SHA256SUMS-dev.txt</a> — 校验值</li>
+        </ul>
+        <p class="hash">SHA-256 安装程序：14d0abe0099d085a49beb37a0556e72e31e7ed7844c4e89770c93ba0c4397905</p>
+        <p class="hash">SHA-256 便携版：1cebba9119761dd53ee40f4d3bc44aaadc6e4276837fe628260f9057247efaa4</p>
+        <p class="small muted">开发者构建属于预发布软件，不含 Pro 功能、订阅或付款。已知限制与问题反馈见 <a href="support.html">支持页面</a>。</p>
+      </div>
+    </section>
+
     <section id="pricing">
       <div class="wrap">
         <p class="kicker">定价与上市</p>
@@ -106,7 +129,8 @@
       <div class="wrap">
         <p class="kicker">常见问题</p>
         <h2>大家最先问的问题</h2>
-        <details><summary>现在可以下载 DiskClear 吗？</summary><p>还不能。DiskClear 仍在预发布准备中，目前没有公开下载链接或 Microsoft Store 页面，也不接受付款。上线后本页与 Store 页面会更新。</p></details>
+        <details><summary>现在可以下载 DiskClear 吗？</summary><p>DiskClear 尚未进入 Microsoft Store。GitHub Releases 已提供<strong>未签名的开发者构建</strong>；Microsoft Store 版本上线时将由 Microsoft 签名。目前不接受付款或预购。</p></details>
+        <details><summary>开发者构建是什么？签名了吗？</summary><p>开发者构建是面向技术用户与测试者的预发布安装程序/便携版，<strong>没有代码签名</strong>，也不是官方 Store 版本，所以 Windows 可能提示 SmartScreen 或“未知发布者”。请在下载页核对 SHA-256 校验值；需要签名、推荐的版本时，请等 Microsoft Store 上线。请保留备份，不要在重要数据上使用预发布构建。</p></details>
         <details><summary>真的免费吗？以后会变成订阅吗？</summary><p>v0.1 免费。Pro 计划为一次性买断，不订阅、不自动续费，并且要等 Pro 功能交付后才开卖。v0.1 期间没有预购，也不预售。</p></details>
         <details><summary>为什么清理后空间没有立刻变大？</summary><p>因为清理只是把文件移入清理回收站，并没有永久删除；在清空回收站或条目过期之前，这些字节仍然占用磁盘。界面会把可还原的移动标为“暂存大小”，不会说成已经释放空间。</p></details>
         <details><summary>清理可以撤销吗？</summary><p>可以。默认情况下，被清理的文件在清理回收站中保留 30 天并可还原。清空回收站或清理过期批次是永久操作，无法撤销。</p></details>
@@ -115,7 +139,7 @@
         <details><summary>支持哪些 Windows 版本？</summary><p>目标：Windows 10 22H2 及以上、Windows 11，x64。v0.1 不计划支持 ARM64 与 Windows 7/8。Windows 实机验证仍在进行中。</p></details>
         <details><summary>应用开源吗？</summary><p>清理规则是明文 JSON；核心引擎、CLI、规则与测试计划以 MIT 许可公开，桌面应用与 Store 构建可能保持专有。目前尚未链接公开源码仓库，开放后会更新本页。</p></details>
         <details><summary>退款怎么处理？</summary><p>v0.1 没有购买，因此没有退款事项。未来官网直购 Pro 计划提供 14 天无理由退款；通过 Microsoft Store 购买按 Microsoft Store 政策处理。</p></details>
-        <details><summary>怎么判断能不能放心试用？</summary><p>DiskClear 会先把文件移入清理回收站，阻止清理受保护的系统路径，不需要管理员权限，也不联网。它仍是新产品，建议先在可承担风险的文件上试用并保留备份，重要数据使用前请阅读 <a href="privacy.html">隐私政策</a>。</p></details>
+        <details><summary>怎么判断能不能放心试用？</summary><p>DiskClear 会先把文件移入清理回收站，阻止清理受保护的系统路径，不需要管理员权限，也不联网。GitHub 开发者构建未签名且属于预发布软件，Windows 可能警告；请校验 SHA-256。建议先在可承担风险的文件上试用并保留备份，重要数据使用前请阅读 <a href="privacy.html">隐私政策</a>。签名后的 Store 版本是推荐给大多数用户的版本。</p></details>
         <div class="buttons"><a class="btn btn-primary" href="support.html">获取支持</a><a class="btn btn-ghost" href="privacy.html">隐私政策</a></div>
       </div>
     </section>
@@ -128,6 +152,8 @@
         <div class="footer-links">
           <a href="privacy.html">隐私</a>
           <a href="support.html">支持</a>
+          <a href="#download">下载</a>
+          <a href="https://github.com/yfccb/diskclear/releases" rel="noopener">Releases</a>
           <a href="https://github.com/yfccb/diskclear/issues" rel="noopener">GitHub</a>
           <a href="../index.html" lang="en">English</a>
         </div>

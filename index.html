@@ -18,6 +18,7 @@
         <a href="#safety">Safety</a>
         <a href="#pricing">Pricing</a>
         <a href="#faq">FAQ</a>
+        <a href="#download">Download</a>
         <a href="support.html">Support</a>
         <a class="lang" href="zh/index.html" hreflang="zh-CN" lang="zh-CN">中文</a>
       </nav>
@@ -32,9 +33,10 @@
         <p class="lead">DiskClear is a Windows disk-space visualizer and safe cleaner. See what is using your disk, choose what to clean, and undo it for 30 days. No subscription, no bundles, no ads, no telemetry — and no admin rights required.</p>
         <div class="buttons">
           <a class="btn btn-primary" href="#how">See how it works</a>
+          <a class="btn btn-ghost" href="#download">Download developer build</a>
           <a class="btn btn-ghost" href="#pricing">Pricing &amp; availability</a>
         </div>
-        <p class="notice">DiskClear is not yet publicly available. The Microsoft Store listing and download links will appear here when they are live. No purchases or pre-orders are being accepted.</p>
+        <p class="notice">DiskClear is not yet in the Microsoft Store. A pre-release, <strong>unsigned developer build</strong> is available on GitHub Releases; the Store release will be signed by Microsoft when it launches. No purchases or pre-orders are being accepted.</p>
       </div>
       <figure class="shot">
         <img src="assets/screenshots/en-overview.png" width="1440" height="900" alt="DiskClear English overview screen showing disk space, cleanup categories and a Cleanup Bin summary.">
@@ -82,6 +84,27 @@
       </div>
     </section>
 
+    <section id="download">
+      <div class="wrap">
+        <p class="kicker">Download</p>
+        <h2>Try the unsigned developer build, or wait for the signed Store release.</h2>
+        <p class="muted">A v0.1 pre-release developer build is available now from GitHub Releases for Windows 10 22H2+ / Windows 11, x64. It is <strong>not</strong> the Microsoft Store release and is <strong>not code-signed</strong>. The Microsoft Store version will be signed by Microsoft and is the recommended download for most users; its link will be added here when it is live.</p>
+        <div class="buttons">
+          <a class="btn btn-primary" href="https://github.com/yfccb/diskclear/releases/tag/v0.1.0-dev" rel="noopener">Download developer build (GitHub)</a>
+          <span class="btn btn-ghost" aria-disabled="true">Microsoft Store — coming soon</span>
+        </div>
+        <div class="warning"><strong>Unsigned developer build.</strong> Windows may show SmartScreen or "Unknown publisher", and some security tools may warn. Verify the SHA-256 checksums before running. This build is for technical users and testers; keep backups and do not use it on data you cannot afford to lose. The Microsoft Store release will be the signed, supported version.</div>
+        <ul class="download-list">
+          <li><a href="https://github.com/yfccb/diskclear/releases/download/v0.1.0-dev/DiskClear-0.1.0-x64.exe" rel="noopener">DiskClear-0.1.0-x64.exe</a> — NSIS installer (121,675,774 bytes)</li>
+          <li><a href="https://github.com/yfccb/diskclear/releases/download/v0.1.0-dev/DiskClear-0.1.0-portable.exe" rel="noopener">DiskClear-0.1.0-portable.exe</a> — portable build (110,641,183 bytes)</li>
+          <li><a href="https://github.com/yfccb/diskclear/releases/download/v0.1.0-dev/SHA256SUMS-dev.txt" rel="noopener">SHA256SUMS-dev.txt</a> — checksums</li>
+        </ul>
+        <p class="hash">SHA-256 installer: 14d0abe0099d085a49beb37a0556e72e31e7ed7844c4e89770c93ba0c4397905</p>
+        <p class="hash">SHA-256 portable: 1cebba9119761dd53ee40f4d3bc44aaadc6e4276837fe628260f9057247efaa4</p>
+        <p class="small muted">The developer build is pre-release software. It does not include Pro features, subscriptions or payments. See the <a href="support.html">support page</a> for known limitations and reporting.</p>
+      </div>
+    </section>
+
     <section id="pricing">
       <div class="wrap">
         <p class="kicker">Pricing &amp; availability</p>
@@ -106,7 +129,8 @@
       <div class="wrap">
         <p class="kicker">FAQ</p>
         <h2>Questions people ask first</h2>
-        <details><summary>Is DiskClear available now?</summary><p>Not yet. DiskClear is in pre-release preparation. There is no public download link or Microsoft Store listing yet, and no payments are being accepted. This page and the Store listing will be updated at launch.</p></details>
+        <details><summary>Is DiskClear available now?</summary><p>DiskClear is not in the Microsoft Store yet. An <strong>unsigned developer build</strong> is available on GitHub Releases; the Microsoft Store release will be signed by Microsoft when it launches. No payments or pre-orders are being accepted.</p></details>
+        <details><summary>What is the developer build? Is it signed?</summary><p>The developer build is a pre-release installer/portable build for technical users and testers. It is <strong>not code-signed</strong> and is not the official Store release, so Windows may show SmartScreen or "Unknown publisher". Verify the SHA-256 checksum published on the download page; for the signed, recommended release, use Microsoft Store when it is available. Keep backups and avoid using pre-release builds on important data.</p></details>
         <details><summary>Is it really free? Is there a subscription?</summary><p>v0.1 will be free. Pro is planned as a one-time purchase — no subscription and no auto-renewal — and will only go on sale after its features are delivered. There are no pre-orders or pre-sales during v0.1.</p></details>
         <details><summary>Why did my free space not increase immediately after cleaning?</summary><p>Because cleaning moves files into the Cleanup Bin instead of permanently deleting them. The bytes are still on your disk until you empty the Cleanup Bin or the entries expire. DiskClear labels this as "staged size" so a reversible move is never described as freed space.</p></details>
         <details><summary>Can I undo a cleanup?</summary><p>Yes — by default, cleaned files stay in the Cleanup Bin for 30 days and can be restored. Emptying the Cleanup Bin or purging an expired batch is permanent and cannot be undone.</p></details>
@@ -115,7 +139,7 @@
         <details><summary>Which Windows versions are supported?</summary><p>Target: Windows 10 22H2 and later, and Windows 11, x64. ARM64 and Windows 7/8 are not planned for v0.1. Windows real-machine validation is still in progress.</p></details>
         <details><summary>Is the app open source?</summary><p>The cleanup rules are plain JSON and the core engine, CLI, rules and tests are planned to be published under the MIT license. The desktop app and Store build may remain proprietary. No public source repository is linked here yet; when it is, this page will be updated.</p></details>
         <details><summary>How do refunds work?</summary><p>v0.1 has no purchases, so there is nothing to refund. For future direct Pro purchases, the planned policy is a 14-day no-questions refund. Purchases made through the Microsoft Store follow Microsoft Store policies.</p></details>
-        <details><summary>How do I know it is safe to try?</summary><p>DiskClear moves files into the Cleanup Bin and blocks protected system paths; it does not request admin rights and never connects to the network. It is still a new product, so start with files you can afford to test on, keep backups, and read the <a href="privacy.html">Privacy Policy</a> before using it on important data.</p></details>
+        <details><summary>How do I know it is safe to try?</summary><p>DiskClear moves files into the Cleanup Bin and blocks protected system paths; it does not request admin rights and never connects to the network. The GitHub developer build is unsigned and pre-release, so Windows may warn; verify its SHA-256. Start with files you can afford to test on, keep backups, and read the <a href="privacy.html">Privacy Policy</a> before using it on important data. The signed Store release is the recommended version for most users.</p></details>
         <div class="buttons"><a class="btn btn-primary" href="support.html">Get support</a><a class="btn btn-ghost" href="privacy.html">Privacy Policy</a></div>
       </div>
     </section>
@@ -128,6 +152,8 @@
         <div class="footer-links">
           <a href="privacy.html">Privacy</a>
           <a href="support.html">Support</a>
+          <a href="#download">Download</a>
+          <a href="https://github.com/yfccb/diskclear/releases" rel="noopener">Releases</a>
           <a href="https://github.com/yfccb/diskclear/issues" rel="noopener">GitHub</a>
           <a href="zh/index.html" lang="zh-CN">中文</a>
         </div>
